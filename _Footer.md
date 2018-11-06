@@ -5,7 +5,7 @@
 
 
 
-![`_Sine Wave motion _`](https://www.electronics-notes.com/images/signal-sine-wave-01.svg)
+![Sine wave Motion with processing](https://www.electronics-notes.com/images/signal-sine-wave-01.svg)
 # 
 
 `_Circle shape_`
