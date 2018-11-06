@@ -3,8 +3,14 @@
 
 2) Encapsulation of Processing functions that would be used  for course topics.
 
-`_Sine Wave motion _`
+
+
+![`_Sine Wave motion _`](https://www.electronics-notes.com/images/signal-sine-wave-01.svg)
+# 
+
 `_Circle shape_`
+#
+
 `_Square shape_`
 `_Circle size mapped to mouse position _`
 
