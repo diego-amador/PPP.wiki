@@ -1,7 +1,8 @@
 
 
 # Welcome to the P++ wiki!
-[PPP Introduction Video](https://youtu.be/U_-NXZgJ0lQ)
+
+[![PPP](http://gdblogs.shu.ac.uk/b2025034/wp-content/uploads/sites/319/2013/10/256px-Processing_Logo_Clipped.svg_.png)](https://youtu.be/U_-NXZgJ0lQ "PPP")
 
 
 [ICOM PROJECT REPORT](https://docs.google.com/document/d/1wNFi_wxYGWQmd-bxpvNCl0aQsliA8UpkD129c8-mb5g/edit?usp=sharing)
